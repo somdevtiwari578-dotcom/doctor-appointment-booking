@@ -1,0 +1,4 @@
+:root { --bs-body-bg: #f3f7f8; --bs-body-color: #16313a; }
+.navbar { background: #0f5c63; }
+.btn-primary { --bs-btn-bg: #0f5c63; --bs-btn-border-color: #0f5c63; --bs-btn-hover-bg: #0b464c; --bs-btn-hover-border-color: #0b464c; --bs-btn-active-bg: #0b464c; }
+.auth { max-width: 400px; }
